@@ -5,9 +5,4 @@ In this proposal just the communications between the Netdata application install
 
 ### Method applied
 The API tests will be executed through Java code using the libraries httpclient and EverIt Json Schema validator.
-Another way of testing the APIs is by Postman. Postman is no my personal choice for complete API testing due to following reasons:
-* Some difficulties integrating it to CI/CD;
-* Hard to maintain big number of tests;
-* Add more things to the test stack.
-
-Although, Postman is very useful to perform local tests before pushing code to repository, and also is a good manner of keeping developers and QA working together keeping a central repo for the Json Schemas to be used. Both Java code and Postman tests are included in the POC.
+Another way of testing the APIs is by Postman, but is better to use it now only as a developer tool.
