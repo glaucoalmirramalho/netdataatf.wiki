@@ -2,3 +2,5 @@ Netdata uses huge Mutant DOM in its web pages, so it is necessary to use a libra
 * Navigate to landing page and check navigation;
 * Get System Overview monitors and check if they are visible;
 * Navigates to CPU, Memory and Swap panels through side menu and check navigation.
+
+No Docker images are being used right now, but I can provide it easily upon request as a POC. To run these tests inside Docker the headless option is ready to be used.
