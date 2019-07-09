@@ -6,13 +6,13 @@ A working Proof of Concept is being included and performs the following operatio
 * Perform monitor data verification;
 * Perform side menu navigation.
 
-Also some tests are included in Postman (will be added by tomorrow):
+Also some tests are included in Postman (<project>/src/test/resources/postman):
 * Perform Schema tests in the local API;
 * Perform Status code;
 * Perform some functional tests;
 
 ### Preconditions.
-Java 8, Maven, installed Netdata, Firefox version 67.0.4.
+Java 8, Maven 3.6, latest Netdata, Firefox version 67.0.4.
 
 ### Instructions.
 1. Clone project from https://github.com/glaucoalmirramalho/netdataatf.git;
