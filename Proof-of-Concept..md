@@ -6,7 +6,7 @@ A working Proof of Concept is being included and performs the following operatio
 * Perform monitor data verification;
 * Perform side menu navigation.
 
-Also some tests are included in Postman:
+Also some tests are included in Postman (will be added by tomorrow):
 * Perform Schema tests in the local API;
 * Perform Status code;
 * Perform some functional tests;
